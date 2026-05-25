@@ -1,0 +1,21 @@
+default_node = "127.0.0.1:9000"
+
+[[my_keys]]
+public = "alex.pub.pem"
+private = "alex.priv.cbor"
+
+[[contacts]]
+name = "Alice"
+key = "alice.pub.pem"
+
+[[contacts]]
+name = "Bob"
+key = "bob.pub.pem"
+
+[[contacts]]
+name = "Alex"
+key = "alex.pub.pem"
+
+[fee_config]
+fee_type = "Percent"
+value = 0.1

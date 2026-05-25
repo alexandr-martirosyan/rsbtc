@@ -1,0 +1,10 @@
+/target
+**/target
+
+# Runtime output
+**/logs/
+*.log
+
+# Local wallet/key artifacts
+wallet/wallet_config.toml
+*.priv.cbor
